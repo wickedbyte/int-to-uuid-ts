@@ -2,6 +2,21 @@
   "name": "@wickedbyte/int-to-uuid",
   "version": "1.0.0",
   "description": "Bidirectional integer-to-UUID encoder using RFC 9562 Version 8",
+  "keywords": [
+    "uuid",
+    "integer",
+    "encode",
+    "decode",
+    "rfc9562",
+    "version8"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wickedbyte/int-to-uuid-ts.git"
+  },
+  "homepage": "https://github.com/wickedbyte/int-to-uuid-ts",
+  "bugs": "https://github.com/wickedbyte/int-to-uuid-ts/issues",
+  "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -12,9 +27,11 @@
       "require": "./dist/index.cjs"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
@@ -27,12 +44,13 @@
     "@node-rs/xxhash": "^1.7.0"
   },
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@types/node": "^25.5.0",
     "eslint": "^9.0.0",
+    "jiti": "^2.6.1",
     "prettier": "^3.0.0",
     "tsup": "^8.0.0",
     "typescript": "^5.5.0",
+    "typescript-eslint": "^8.57.2",
     "vitest": "^3.0.0"
   }
 }
